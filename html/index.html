@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>vanta-management</title>
+<link rel="stylesheet" href="vanta.css">
+<link rel="stylesheet" href="management.css">
+</head>
+<body class="v-root">
+    <!-- Boss menu -->
+    <div class="mg is-hidden" id="menu">
+        <div class="v-panel mg__window">
+            <aside class="mg__side">
+                <div class="mg__brand"><span id="brandIcon"></span><div><strong id="label"></strong><small id="who"></small></div></div>
+                <div class="mg__balance is-hidden" id="balanceBox"><small id="balanceLabel"></small><strong id="balance"></strong></div>
+                <nav class="mg__nav" id="nav"></nav>
+                <button type="button" class="mg__close" data-close id="closeBtn"></button>
+            </aside>
+            <main class="mg__main" id="main"></main>
+        </div>
+    </div>
+
+    <!-- Job / gang offer (no mouse focus; Y accepts) -->
+    <div class="v-panel offer is-hidden" id="offer">
+        <span class="offer__icon" id="offerIcon"></span>
+        <div><strong id="offerText"></strong><small><span id="offerKeys"></span> · <span id="offerTime"></span>s</small></div>
+    </div>
+
+    <div class="mg-toast is-hidden" id="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
